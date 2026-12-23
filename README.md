@@ -1,12 +1,13 @@
 # Hi there, I'm Ai Duyen 👋
 
-### Data Analyst | Growth Analyst | Data-Driven Decision Making
+### Targeting Quantitative Data Analyst | Market Intelligence | Business Intelligence Roles
 
-Data Analyst with 5+ years of experience in Commercial functions, including Marketing and Trade Marketing. I combine business understanding with analytics expertise to transform data into actionable insights that support strategic decision-making and business growth.
+Data Analyst professional with 5+ years of experience delivering competitive analysis, category performance insights, and strategic recommendations across FMCG and retail businesses. Experienced in leveraging NielsenIQ, internal commercial data, and market research to evaluate market dynamics, monitor competitor activities, identify growth opportunities, and support business decision-making. Strong expertise in Power BI, SQL, Python, dashboard automation, and executive reporting, with a proven ability to translate complex data into actionable commercial insights for senior leadership.
+
 
 ## 👤 About Me
 
-* Seeking opportunities as a **Data Analyst, Growth Analyst, or other data-driven decision support roles**.
+* Seeking opportunities as a **Data Analyst, Quantitative Analyst, Market Intelligence, and Business Intelligence Analyst**.
 * Experienced in data modeling, dashboard development, reporting automation, and performance analytics.
 * Strong business acumen gained from 5+ years in Marketing & Trade Marketing.
 * Skilled in stakeholder communication, data storytelling, pitching, and executive presentations.
